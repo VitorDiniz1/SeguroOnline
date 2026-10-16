@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seguro Online | Proteção de Dados Pessoais na Internet</title>
+  <meta name="description" content="Guia simples e prático para proteger seus dados pessoais, evitar golpes digitais e saber o que fazer se uma conta for invadida.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="#inicio" class="brand" aria-label="Seguro Online - início">
+        <span>Seguro<strong>Online</strong></span>
+      </a>
+      <nav id="menu" class="nav" aria-label="Navegação principal">
+        <a href="#senhas">Senhas</a>
+        <a href="#golpes">Golpes</a>
+        <a href="#redes">Redes sociais</a>
+        <a href="#lgpd">LGPD</a>
+        <a href="#invadido">Fui invadido</a>
+        <a href="#checklist">Checklist</a>
+      </nav>
+      <div class="topbar__actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Alternar tema claro/escuro">Tema</button>
+        <button id="menuToggle" class="icon-btn menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow">Trabalho de extensão • UniLaSalle • Sistemas de Informação</p>
+          <h1>Proteja seus dados pessoais <span>na internet</span></h1>
+          <p class="lead">Golpes digitais, senhas fracas e perfis abertos demais afetam qualquer pessoa. Aqui você encontra dicas simples, sem termos difíceis, para se proteger no dia a dia.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#checklist">Fazer meu checklist</a>
+            <a class="btn btn--ghost" href="#invadido">Minha conta foi invadida</a>
+          </div>
+        </div>
+        <ul class="hero__stats" aria-label="Resumo do site">
+          <li><strong>5</strong><span>temas essenciais</span></li>
+          <li><strong>10</strong><span>hábitos no checklist</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SENHAS -->
+    <section id="senhas" class="section reveal">
+      <div class="container">
+        <header class="section__head">
+          <span class="tag">Senhas e contas</span>
+          <h2>Sua senha é a chave da sua vida digital</h2>
+          <p>Quem descobre uma senha pode acessar e-mail, redes sociais, bancos e aplicativos. Três hábitos já reduzem muito o risco.</p>
+        </header>
+
+        <div class="grid grid--3">
+          <article class="card">
+            <h3>Não repita senhas</h3>
+            <p>Quando um site vaza dados, criminosos testam a mesma senha em outros serviços. Uma senha diferente para cada conta impede que um vazamento vire vários.</p>
+          </article>
+          <article class="card">
+            <h3>Guarde com segurança</h3>
+            <p>Memorizar tudo leva à repetição. Anotar em papel ou nas notas do celular expõe você a perda e furto. O ideal é um <strong>gerenciador de senhas</strong>, que cria e guarda senhas fortes por você.</p>
+          </article>
+          <article class="card">
+            <h3>Ative a verificação em duas etapas</h3>
+            <p>Além da senha, o serviço pede um código ou confirmação no celular. Mesmo que descubram sua senha, a conta continua protegida.</p>
+          </article>
+        </div>
+
+        <div class="tool">
+          <h3>Teste a força de uma senha</h3>
+          <p class="muted">A análise acontece só no seu navegador. Nada é enviado ou salvo. Mesmo assim, <strong>não digite uma senha real que você usa</strong>: invente uma parecida.</p>
+          <label for="pwInput" class="sr-only">Digite uma senha de teste</label>
+          <div class="pw">
+            <input id="pwInput" type="password" autocomplete="off" placeholder="Digite uma senha de exemplo">
+            <button id="pwShow" class="btn btn--small" type="button" aria-pressed="false">Mostrar</button>
+          </div>
+          <div class="meter" aria-hidden="true"><div id="pwBar" class="meter__bar"></div></div>
+          <p id="pwLabel" class="pw__label" aria-live="polite">Digite algo para analisar.</p>
+          <ul id="pwTips" class="pw__tips"></ul>
+        </div>
+
+        <aside class="callout">
+          <strong>Dica de ouro:</strong> frases longas funcionam melhor que palavras complicadas. Algo como quatro palavras aleatórias separadas por símbolos é mais forte e mais fácil de lembrar do que "S3nh@123".
+        </aside>
+      </div>
+    </section>
+
+    <!-- GOLPES -->
+    <section id="golpes" class="section section--alt reveal">
+      <div class="container">
+        <header class="section__head">
+          <span class="tag">Golpes digitais</span>
+          <h2>Como reconhecer e evitar os golpes mais comuns</h2>
+          <p>Golpistas apostam em <strong>urgência, medo e promessas boas demais</strong>. Clique em cada golpe para ver como funciona e como se proteger.</p>
+        </header>
+
+        <div class="accordion" id="golpesList">
+          <details class="acc">
+            <summary><span>Golpe do Pix</span></summary>
+            <div class="acc__body">
+              <p><strong>Como funciona:</strong> a pessoa recebe um pedido de transferência urgente (parente "com problema", cobrança falsa, comprovante falso de pagamento) e faz o Pix sem confirmar.</p>
+              <p><strong>Como se proteger:</strong></p>
+              <ul>
+                <li>Confirme por ligação ou pessoalmente antes de transferir.</li>
+                <li>Confira o nome do destinatário que aparece antes de concluir.</li>
+                <li>Desconfie de comprovantes por imagem: confirme no app do seu banco se o dinheiro realmente entrou.</li>
+                <li>Configure limites de Pix, principalmente no período noturno.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="acc">
+            <summary><span>Conta de WhatsApp invadida ou clonada</span></summary>
+            <div class="acc__body">
+              <p><strong>Como funciona:</strong> o criminoso convence a vítima a informar o código de seis dígitos que chega por SMS, e assim assume a conta e pede dinheiro aos contatos.</p>
+              <p><strong>Como se proteger:</strong></p>
+              <ul>
+                <li><strong>Nunca</strong> compartilhe códigos de verificação, nem com "amigos" ou "suporte".</li>
+                <li>Ative a verificação em duas etapas do WhatsApp, com um PIN que só você sabe.</li>
+                <li>Se um contato pedir dinheiro por mensagem, ligue para ele antes.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="acc">
+            <summary><span>Falso suporte bancário</span></summary>
+            <div class="acc__body">
+              <p><strong>Como funciona:</strong> alguém liga ou manda mensagem dizendo ser do banco, fala de uma "compra suspeita" e pede dados, senhas ou que você instale um aplicativo.</p>
+              <p><strong>Como se proteger:</strong></p>
+              <ul>
+                <li>Banco de verdade não pede senha, token ou código por telefone ou mensagem.</li>
+                <li>Desligue e ligue você mesmo para o número oficial que está no cartão ou no app.</li>
+                <li>Nunca instale aplicativos por orientação de quem ligou.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="acc">
+            <summary><span>Loja virtual falsa</span></summary>
+            <div class="acc__body">
+              <p><strong>Como funciona:</strong> sites com preços muito abaixo do mercado, que cobram e nunca entregam o produto.</p>
+              <p><strong>Como se proteger:</strong></p>
+              <ul>
+                <li>Pesquise o nome da loja junto com a palavra "reclamações" antes de comprar.</li>
+                <li>Verifique o endereço do site com cuidado, pois golpistas trocam uma letra.</li>
+                <li>Prefira pagar com cartão de crédito, que permite contestar a compra.</li>
+                <li>Preço bom demais costuma ser sinal de alerta.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="acc">
+            <summary><span>Promoção falsa</span></summary>
+            <div class="acc__body">
+              <p><strong>Como funciona:</strong> mensagens com prêmios, cupons ou "últimas unidades" que levam a links falsos para roubar dados ou cobrar taxas.</p>
+              <p><strong>Como se proteger:</strong></p>
+              <ul>
+                <li>Não clique em links recebidos de remetentes desconhecidos.</li>
+                <li>Procure a promoção no site ou app oficial da empresa.</li>
+                <li>Prêmio que exige pagamento de "taxa" para liberar é golpe.</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+
+        <div class="phish">
+          <h3>Sinais de uma mensagem suspeita (SMS, WhatsApp ou e-mail)</h3>
+          <div class="grid grid--4">
+            <div class="chip"><strong>Urgência</strong><span>"Sua conta será bloqueada hoje!"</span></div>
+            <div class="chip"><strong>Link estranho</strong><span>Endereço diferente do site oficial ou encurtado.</span></div>
+            <div class="chip"><strong>Pedido de dados</strong><span>Senha, código, CPF ou dados do cartão.</span></div>
+            <div class="chip"><strong>Remetente desconhecido</strong><span>Número ou e-mail que você nunca viu.</span></div>
+          </div>
+          <p class="muted">Clicou em um link e depois desconfiou? Troque a senha da conta envolvida, ative a verificação em duas etapas e avise seu banco se informou dados financeiros.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- REDES SOCIAIS -->
+    <section id="redes" class="section reveal">
+      <div class="container">
+        <header class="section__head">
+          <span class="tag">Redes sociais e privacidade</span>
+          <h2>O que você publica diz muito sobre você</h2>
+          <p>Perfis públicos, localização em tempo real e permissões de aplicativos entregam informações que criminosos usam para montar golpes personalizados.</p>
+        </header>
+
+        <div class="grid grid--3">
+          <article class="card">
+            <h3>Perfil público ou privado?</h3>
+            <p>Com perfil público, qualquer pessoa vê fotos, família, rotina e locais. Se não precisa de alcance, deixe o perfil privado e aceite só quem você conhece.</p>
+          </article>
+          <article class="card">
+            <h3>Localização em tempo real</h3>
+            <p>Mostrar onde você está avisa que sua casa está vazia. Prefira postar depois que voltou e compartilhe localização apenas com pessoas de confiança.</p>
+          </article>
+          <article class="card">
+            <h3>Permissões de aplicativos</h3>
+            <p>Um app de lanterna não precisa do seu microfone ou da sua lista de contatos. Libere só o que faz sentido para a função do app.</p>
+          </article>
+        </div>
+
+        <div class="tool">
+          <h3>Como revisar as permissões do celular</h3>
+          <div class="tabs" role="tablist" aria-label="Sistema do celular">
+            <button class="tab is-active" role="tab" aria-selected="true" data-tab="android" type="button">Android</button>
+            <button class="tab" role="tab" aria-selected="false" data-tab="ios" type="button">iPhone (iOS)</button>
+          </div>
+          <div class="tabpanel is-active" id="tab-android" role="tabpanel">
+            <ol>
+              <li>Abra <strong>Configurações</strong> e entre em <strong>Segurança e privacidade</strong> (o nome varia conforme o aparelho).</li>
+              <li>Toque em <strong>Gerenciador de permissões</strong>.</li>
+              <li>Escolha uma permissão (câmera, microfone, localização, contatos) e veja quais apps têm acesso.</li>
+              <li>Remova o acesso dos apps que não precisam dela.</li>
+            </ol>
+          </div>
+          <div class="tabpanel" id="tab-ios" role="tabpanel" hidden>
+            <ol>
+              <li>Abra <strong>Ajustes</strong> e toque em <strong>Privacidade e Segurança</strong>.</li>
+              <li>Escolha uma categoria, como Localização, Câmera, Microfone ou Contatos.</li>
+              <li>Veja a lista de apps com acesso e desative os desnecessários.</li>
+              <li>Em Localização, prefira "Ao usar o app" em vez de "Sempre".</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LGPD -->
+    <section id="lgpd" class="section section--alt reveal">
+      <div class="container">
+        <header class="section__head">
+          <span class="tag">Proteção de dados e conscientização</span>
+          <h2>LGPD: seus dados têm dono, e é você</h2>
+          <p>A Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018) define regras para empresas e órgãos que coletam e usam dados de pessoas no Brasil. O objetivo é proteger a privacidade e dar a você controle sobre suas informações.</p>
+        </header>
+
+        <div class="two-col">
+          <div>
+            <h3>Seus direitos como titular</h3>
+            <ul class="check">
+              <li>Saber se uma empresa trata seus dados e ter acesso a eles.</li>
+              <li>Corrigir dados incompletos ou desatualizados.</li>
+              <li>Pedir a eliminação de dados tratados com base no seu consentimento.</li>
+              <li>Ser informado sobre com quem seus dados são compartilhados.</li>
+              <li>Revogar o consentimento que você deu.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Antes de aceitar "termos e permissões"</h3>
+            <ul class="check">
+              <li>Veja <strong>quais dados</strong> são pedidos e <strong>para quê</strong>.</li>
+              <li>Desconfie quando o pedido não combina com o serviço.</li>
+              <li>Prefira recusar o que é opcional.</li>
+              <li>Procure o canal de contato do encarregado de dados da empresa.</li>
+            </ul>
+          </div>
+        </div>
+
+        <aside class="callout">
+          <strong>Precisa reclamar?</strong> Primeiro procure a própria empresa. Se não houver solução, é possível registrar reclamação na ANPD (Autoridade Nacional de Proteção de Dados), em <a href="https://www.gov.br/anpd" target="_blank" rel="noopener">gov.br/anpd</a>.
+        </aside>
+      </div>
+    </section>
+
+    <!-- FUI INVADIDO -->
+    <section id="invadido" class="section reveal">
+      <div class="container">
+        <header class="section__head">
+          <span class="tag">Plano de ação</span>
+          <h2>Minha conta foi invadida. E agora?</h2>
+          <p>Agir rápido faz diferença. Siga os passos na ordem e marque os que você já fez.</p>
+        </header>
+
+        <ol class="steps" id="steps">
+          <li><label><input type="checkbox"><span><strong>Troque a senha</strong> da conta invadida (e de qualquer outra que use a mesma senha) usando um aparelho confiável.</span></label></li>
+          <li><label><input type="checkbox"><span><strong>Ative a verificação em duas etapas</strong> e encerre sessões abertas em outros aparelhos.</span></label></li>
+          <li><label><input type="checkbox"><span><strong>Use a recuperação oficial</strong> do aplicativo ou site se perdeu o acesso (e-mail, telefone ou suporte).</span></label></li>
+          <li><label><input type="checkbox"><span><strong>Avise seus contatos</strong> por outro canal, para que ninguém caia em pedidos de dinheiro feitos em seu nome.</span></label></li>
+          <li><label><input type="checkbox"><span><strong>Se envolveu dinheiro</strong>, ligue imediatamente para o banco pelo número oficial e peça bloqueio e contestação. No Pix, solicite o acionamento do mecanismo de devolução.</span></label></li>
+          <li><label><input type="checkbox"><span><strong>Registre um boletim de ocorrência</strong>, que pode ser feito online na delegacia virtual do seu estado, e guarde prints e comprovantes.</span></label></li>
+        </ol>
+        <p id="stepsMsg" class="muted" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- CHECKLIST -->
+    <section id="checklist" class="section section--alt reveal">
+      <div class="container narrow">
+        <header class="section__head">
+          <span class="tag">Checklist</span>
+          <h2>Seu nível de proteção hoje</h2>
+          <p>Marque os hábitos que você já pratica. Suas marcações ficam salvas apenas neste navegador.</p>
+        </header>
+
+        <div class="progress" role="progressbar" aria-label="Hábitos marcados" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress">
+          <div class="progress__bar" id="progressBar"></div>
+        </div>
+        <p id="progressText" class="progress__text" aria-live="polite">0 de 10 hábitos</p>
+
+        <ul class="checklist" id="checklist-items">
+          <li><label><input type="checkbox" data-k="1"> Uso senhas diferentes em cada conta importante</label></li>
+          <li><label><input type="checkbox" data-k="2"> Uso um gerenciador de senhas</label></li>
+          <li><label><input type="checkbox" data-k="3"> Tenho verificação em duas etapas no e-mail e no WhatsApp</label></li>
+          <li><label><input type="checkbox" data-k="4"> Nunca compartilho códigos recebidos por SMS ou app</label></li>
+          <li><label><input type="checkbox" data-k="5"> Confirmo por ligação pedidos de dinheiro feitos por mensagem</label></li>
+          <li><label><input type="checkbox" data-k="6"> Desconfio de links e promoções que chegam sem eu pedir</label></li>
+          <li><label><input type="checkbox" data-k="7"> Meu perfil principal nas redes sociais é privado</label></li>
+          <li><label><input type="checkbox" data-k="8"> Não compartilho localização em tempo real publicamente</label></li>
+          <li><label><input type="checkbox" data-k="9"> Reviso as permissões dos aplicativos que instalo</label></li>
+          <li><label><input type="checkbox" data-k="10"> Mantenho celular e aplicativos sempre atualizados</label></li>
+        </ul>
+        <button id="resetChecklist" class="btn btn--ghost btn--small" type="button">Limpar checklist</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p><strong>SeguroOnline</strong> é um projeto de extensão dos alunos de Sistemas de Informação da UniLaSalle, criado para conscientizar a comunidade sobre a proteção de dados pessoais na internet.</p>
+      <p class="small">Conteúdo informativo e educativo. Em caso de fraude, procure seu banco e a polícia.</p>
+      <a href="#inicio" class="small">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
