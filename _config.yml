@@ -1,0 +1,7 @@
+# Usado apenas se o repositório for publicado pelo GitHub Pages.
+# Mantém fora do site publicado o que é interno do projeto.
+exclude:
+  - dados-brutos
+  - scripts
+  - PLANO-PESQUISA.md
+  - RELATORIO-ALTERACOES.md
