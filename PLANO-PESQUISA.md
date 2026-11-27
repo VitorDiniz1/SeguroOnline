@@ -67,4 +67,4 @@ Privacidade: nenhuma ferramenta envia dados. Autoavaliação e quiz não salvam 
 
 ## Skills
 
-Disponíveis e usadas: `frontend-design`, `dataviz`, `design-system` (versão sem prefixo). Não disponíveis nesta sessão: `design:ux-copy`, `humanizer`, `design:research-synthesis`, `design:accessibility-review`, `design:design-critique`. As etapas que dependeriam delas serão feitas manualmente, com os critérios do prompt.
+Disponíveis e usadas: `frontend-design`, `dataviz`. Disponível mas não carregada: `design-system` (versão sem prefixo, voltada a tokens e slides); os tokens seguiram os critérios das duas anteriores. Não disponíveis nesta sessão: `design:ux-copy`, `humanizer`, `design:research-synthesis`, `design:accessibility-review`, `design:design-critique`. As etapas que dependeriam delas serão feitas manualmente, com os critérios do prompt.
