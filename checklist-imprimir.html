@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checklist para imprimir | SeguroOnline</title>
+  <meta name="description" content="Checklist de proteção na internet em uma página, para imprimir ou salvar em PDF.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Crect width=%2716%27 height=%2716%27 rx=%273%27 fill=%27%231e5a46%27/%3E%3Cg fill=%27%23fff%27%3E%3Crect x=%273%27 y=%274%27 width=%272.6%27 height=%272.6%27/%3E%3Crect x=%276.7%27 y=%274%27 width=%272.6%27 height=%272.6%27 fill=%27%23f2703a%27/%3E%3Crect x=%2710.4%27 y=%274%27 width=%272.6%27 height=%272.6%27/%3E%3Crect x=%273%27 y=%279.4%27 width=%272.6%27 height=%272.6%27/%3E%3Crect x=%276.7%27 y=%279.4%27 width=%272.6%27 height=%272.6%27/%3E%3Crect x=%2710.4%27 y=%279.4%27 width=%272.6%27 height=%272.6%27/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Página pensada para caber numa folha A4 */
+    body { background: var(--fundo); }
+    .folha { width: min(760px, 100% - 2rem); margin: 2rem auto; }
+    .folha h1 { font-size: var(--t-4); max-width: 22ch; }
+    .folha h2 { font-size: 1.2rem; margin: 1.6rem 0 .5rem; letter-spacing: 0; }
+    .folha ul { list-style: none; padding: 0; margin: 0; }
+    .folha li { display: flex; gap: .7rem; align-items: flex-start; padding: .45rem 0; border-bottom: 1px solid var(--linha); }
+    .caixa { width: 1.1rem; height: 1.1rem; border: 2px solid var(--tinta); border-radius: 3px; flex-shrink: 0; margin-top: .2rem; }
+    .folha ol { padding-left: 1.2rem; margin: 0; }
+    .folha ol li { display: list-item; border: 0; padding: .2rem 0; }
+    .acoes { display: flex; gap: .75rem; flex-wrap: wrap; margin: 1rem 0 0; }
+    .rodape-folha { margin-top: 1.6rem; font-size: var(--t-0); color: var(--tinta-suave); border-top: 2px solid var(--tinta); padding-top: .6rem; }
+    @media print {
+      @page { size: A4; margin: 14mm; }
+      .folha { width: auto; margin: 0; }
+      .folha h1 { font-size: 20pt; }
+      .folha h2 { font-size: 12pt; margin-top: 10pt; }
+      .folha li { padding: 3pt 0; font-size: 10.5pt; }
+      .caixa { border-color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <main class="folha">
+    <h1>Checklist de proteção na internet</h1>
+    <p class="muted">Feito a partir de uma pesquisa com <span data-meta="n">24</span> alunos do 3º ano. Marque à caneta o que você já faz e volte nos itens em branco.</p>
+    <div class="acoes no-print">
+      <button class="btn btn--primary" type="button" id="imprimir">Imprimir ou salvar em PDF</button>
+      <a class="btn btn--small" href="index.html#checklist">Voltar ao site</a>
+    </div>
+
+    <h2>Hábitos do dia a dia</h2>
+    <ul>
+      <li><span class="caixa" aria-hidden="true"></span>Uso senhas diferentes em cada conta importante</li>
+      <li><span class="caixa" aria-hidden="true"></span>Uso um gerenciador de senhas</li>
+      <li><span class="caixa" aria-hidden="true"></span>Tenho verificação em duas etapas no e-mail e no WhatsApp</li>
+      <li><span class="caixa" aria-hidden="true"></span>Nunca compartilho códigos recebidos por SMS ou app</li>
+      <li><span class="caixa" aria-hidden="true"></span>Confirmo por ligação pedidos de dinheiro feitos por mensagem</li>
+      <li><span class="caixa" aria-hidden="true"></span>Desconfio de links e promoções que chegam sem eu pedir</li>
+      <li><span class="caixa" aria-hidden="true"></span>Meu perfil principal nas redes sociais é privado</li>
+      <li><span class="caixa" aria-hidden="true"></span>Não compartilho localização em tempo real publicamente</li>
+      <li><span class="caixa" aria-hidden="true"></span>Reviso as permissões dos aplicativos que instalo</li>
+      <li><span class="caixa" aria-hidden="true"></span>Mantenho celular e aplicativos sempre atualizados</li>
+    </ul>
+
+    <h2>Se uma conta for invadida</h2>
+    <ol>
+      <li>Troque a senha de um aparelho confiável, e de qualquer outra conta com a mesma senha.</li>
+      <li>Ative a verificação em duas etapas e encerre as sessões em aparelhos desconhecidos.</li>
+      <li>Use a recuperação oficial do app se perdeu o acesso.</li>
+      <li>Avise seus contatos por outro canal.</li>
+      <li>Se teve dinheiro, ligue para o banco pelo número do cartão e peça bloqueio. No Pix, peça o MED.</li>
+      <li>Registre boletim de ocorrência na delegacia on-line do seu estado e guarde os prints.</li>
+    </ol>
+
+    <h2>Sinais de golpe numa mensagem</h2>
+    <ul>
+      <li><span class="caixa" aria-hidden="true"></span>Pressa ou ameaça: "hoje", "bloqueio", "última chance"</li>
+      <li><span class="caixa" aria-hidden="true"></span>Pedido de código, senha, CPF ou dados do cartão</li>
+      <li><span class="caixa" aria-hidden="true"></span>Link com endereço estranho ou encurtado</li>
+      <li><span class="caixa" aria-hidden="true"></span>Número novo ou desconhecido pedindo dinheiro</li>
+    </ul>
+
+    <p class="rodape-folha">SeguroOnline, projeto de extensão de Sistemas de Informação da UniLaSalle. Mais dicas, quiz e passo a passo completo no site.</p>
+  </main>
+
+  <script src="dados/pesquisa.js"></script>
+  <script src="graficos.js"></script>
+  <script>
+    document.getElementById("imprimir").addEventListener("click", function () { window.print(); });
+  </script>
+</body>
+</html>
